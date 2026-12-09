@@ -1,15 +1,3 @@
-# *************************************************************************** #
-#                                                                             #
-#                                                         :::      ::::::::   #
-#    ft_finally_block.py                                :+:      :+:    :+:   #
-#                                                     +:+ +:+         +:+     #
-#    By: mibaboul <mibaboul@student.42angouleme.    +#+  +:+       +#+        #
-#                                                 +#+#+#+#+#+   +#+           #
-#    Created: 2026/11/25 16:47:54 by mibaboul          #+#    #+#             #
-#    Updated: 2026/11/25 16:47:54 by mibaboul         ###   ########.fr       #
-#                                                                             #
-# *************************************************************************** #
-
 class GardenError(Exception):
     def __init__(self, message: str = "Unknown garden error") -> None:
         Exception.__init__(self, message)
@@ -27,11 +15,9 @@ def water_plant(plant_name: str) -> None:
 
 
 def test_watering_system() -> None:
-    tests: list[tuple[str, list[str]]] = [
-        ("valid", ["Tomato", "Lettuce", "Carrots"]),
-        ("invalid", ["Tomato", "lettuce", "Carrots"]),
-    ]
-    for label, plants in tests:
+    Vtests : list = ["Tomato", "Lettuce", "Carrots"]
+    Itests : list = ["Tomato", "lettuce", "carrots"]
+    for label, plants in [("Valid", Vtests), ("Invalid", Itests)]:
         print()
         print(f"Testing {label} plants...")
         print("Opening watering system")
