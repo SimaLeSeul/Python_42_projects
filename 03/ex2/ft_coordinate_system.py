@@ -32,7 +32,7 @@ if __name__ == "__main__":
         print(f"It includes: X={t1[0]}, Y={t1[1]}, Z={t1[2]}")
         dist: float = math.sqrt(t1[0] ** 2 + t1[1] ** 2 + t1[2] ** 2)
         print(f"Distance to center: {dist:.4f}")
-        print("") 
+        print("")
         print("Get a second set of coordinates")
         t2: tuple[float, float, float] = get_player_pos()
         dist2: float = math.sqrt(

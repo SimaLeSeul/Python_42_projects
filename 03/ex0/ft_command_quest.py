@@ -12,4 +12,4 @@ if __name__ == "__main__":
         while i < argc:
             print(f"Argument {i}: {sys.argv[i]}")
             i += 1
-        print(f"Total arguments: {argc}")
+    print(f"Total arguments: {argc}")
