@@ -57,7 +57,7 @@ def main() -> None:
     print(f"Saving data to '{new_name}'")
     try:
         new_file: typing.IO[str] = open(new_name, "w")
-    except OSError as error:
+    except (OSError, ValueError) as error:
         print(f"[STDERR] Error opening file '{new_name}': {error}",
               file=sys.stderr)
         print("Data not saved.")
